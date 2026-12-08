@@ -1,0 +1,7 @@
+node_modules/
+forum.db
+*.db-journal
+cookies*.txt
+.env
+npm-debug.log*
+
